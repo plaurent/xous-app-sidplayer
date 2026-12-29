@@ -260,3 +260,7 @@ This produces a signed `xous.img` under
 To keep audio glitch-free on the single-core CPU, the app deliberately avoids
 background timer threads: it repaints only on user actions (and once per shuffle
 track change), and it feeds the codec from its refill callback.
+
+## TLS / networking
+
+Uses `tls.accessible(host, true)` only, which probes port 443 — correct for its HTTPS-only fetching. **Does not need patch 0001.**
