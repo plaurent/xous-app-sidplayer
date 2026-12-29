@@ -8,6 +8,8 @@ Beyond the built-in demo tune, it can **download a folder of `.sid` files over
 HTTPS**, store them locally in the PDDB, and browse/play them from a scrollable
 list — including a **random shuffle** mode.
 
+![SID Music Player on a Precursor: the scrollable tune list with the key legend below](./assets/sidplayer.png)
+
 ---
 
 ## Quick start
